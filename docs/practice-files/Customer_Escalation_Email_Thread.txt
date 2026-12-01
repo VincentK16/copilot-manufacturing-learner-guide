@@ -1,0 +1,49 @@
+SYNTHETIC TRAINING EMAIL THREAD – Fabrikam Components / Contoso Motors (both fictional)
+Tip for trainers: send this thread to your own demo mailbox (paste each message, oldest first) so Copilot in Outlook can summarize it.
+
+From: Laura Weiss <laura.weiss@contosomotors.example>
+To: Priya Nair <priya.nair@fabrikam.example>
+Date: Mon 16 Nov 2026 08:12
+Subject: URGENT – Complaint CM-2026-117 – loose bolts on BRK-220, lot L3-1113
+
+Priya,
+This morning our seat assembly line found 14 BRK-220 brackets with loose M8 bolts, all from lot L3-1113 delivered on Saturday. This is a safety-related part. We have stopped using the lot.
+We need by end of today: (1) confirmation of containment at your site and in transit, (2) quantity at risk, (3) a replacement shipment plan. 8D D3 within 24 hours, D4 within 5 working days.
+If our line stops because of shortage, downtime charges will apply per the supply agreement.
+Laura Weiss, Supplier Quality Engineer, Contoso Motors
+
+From: Priya Nair
+To: Mei Lin Tan; Daniel Reyes
+Date: Mon 16 Nov 2026 08:40
+Subject: FW: URGENT – Complaint CM-2026-117
+
+Mei Lin, Daniel – see below. Contoso's next build needs 1,800 units by Wednesday. I'll call Laura at 10:00. What can I commit to on containment and replacement?
+
+From: Mei Lin Tan
+To: Priya Nair; Daniel Reyes; Kenji Sato; Aisha Rahman
+Date: Mon 16 Nov 2026 09:25
+Subject: RE: FW: URGENT – Complaint CM-2026-117
+
+All – first findings: nutrunner T-07 on station 3 was overdue for calibration since 10 Nov and reads +3.1 N·m high, so bolts were under-torqued. Night shift skipped the start-of-shift torque check 10–13 Nov (staffing).
+Actions now: T-07 out of service, spare T-09 installed; quarantine of all FG stock; 100% torque re-check starting 10:00. Aisha – please confirm how many FG units we have. Kenji – please check T-05/T-06/T-08 calibration dates today.
+
+From: Aisha Rahman
+To: Mei Lin Tan; Priya Nair
+Date: Mon 16 Nov 2026 11:05
+Subject: RE: FW: URGENT – Complaint CM-2026-117
+
+3,100 units in FG. Re-check running on 2 stations, we should finish by tomorrow 14:00. So far 820 checked, 12 NG (reworked).
+
+From: Kenji Sato
+To: Mei Lin Tan
+Date: Mon 16 Nov 2026 12:30
+Subject: RE: FW: URGENT – Complaint CM-2026-117
+
+T-05, T-06, T-08 all within calibration. Calibration lab backlog is the real problem – 6 tools across the plant are due this month. I suggest we add a system lock-out so an overdue tool can't start.
+
+From: Daniel Reyes
+To: Mei Lin Tan; Priya Nair
+Date: Mon 16 Nov 2026 13:10
+Subject: RE: FW: URGENT – Complaint CM-2026-117
+
+Approved: express freight for 1,800 replacement units from re-checked stock, ship Tuesday. Priya, please reply to Laura today with containment status and the plan. Keep it factual – don't speculate on root cause beyond what we've confirmed. Mei Lin, I want this on the agenda for the Monthly Operations Review on 3 Dec.
