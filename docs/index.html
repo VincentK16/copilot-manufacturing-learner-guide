@@ -82,7 +82,12 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:12.5px}
 @media (max-width:700px){.bp-grid{grid-template-columns:1fr 1fr}.bp-flow{flex-direction:column}.bp-road{width:100%;flex:0 0 60px}.bp-node{flex:none;width:100%}.bp-stage{min-height:0}}
 @media (prefers-reduced-motion:reduce){.bp-stage *{animation:none!important;transition:none!important}.bp-truck{inset-inline-start:auto;inset-inline-end:0}.bp-meter i{width:95%}}
 @media print{.bp-ctrl,.bp-bar{display:none}.bp-stage{background:#0b3d61}}
-.howto{border:2px solid var(--accent);background:var(--soft2);border-radius:12px;padding:14px 18px;margin-block-start:14px}.howto h3{margin-block-start:0;color:var(--brand2)}.howto td .pw{margin:0}</style></head><body>
+.howto{border:2px solid var(--accent);background:var(--soft2);border-radius:12px;padding:14px 18px;margin-block-start:14px}.howto h3{margin-block-start:0;color:var(--brand2)}.howto td .pw{margin:0}.bp-tk{display:inline-block;transform:scaleX(-1);font-style:normal}
+.rp-pick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-block:10px}.rp-pick button{border:1px solid var(--accent);background:var(--card);color:var(--brand2);border-radius:16px;padding:5px 12px;cursor:pointer;font-size:13.5px}.rp-pick button.on{background:var(--accent);color:#fff;font-weight:700}
+.rp-status{font-weight:600;color:var(--brand2)}.rp-note{font-size:14px}
+.rpbar{background:var(--soft2);border:1px dashed var(--accent);border-radius:8px;padding:8px 12px;font-size:14px;margin-block:10px}.rpbar.mine{background:#fff6d6;border:2px solid #f2b600;color:#3b2f00}
+.cpr{display:none;margin-block-start:6px;background:#107c41;color:#fff;border:0;border-radius:6px;padding:5px 12px;cursor:pointer;font-size:13px}.has-role .cpr{display:inline-block}
+.rpbadge{margin-inline-start:auto;background:var(--accent);color:#fff!important;font-weight:700}</style></head><body>
 <header><h1>Microsoft 365 Copilot — Hands-on Learner Guide</h1>
 <p><b>Your day as a plant manager, with Copilot.</b> 4 warm-ups on your own Copilot, then 21 short exercises across Copilot Chat, Word, Excel, Outlook, PowerPoint and Agent Builder.</p>
 <p>Tick each exercise as you go. Every exercise ends with a “try it on your own work” prompt — that’s where the real value is.</p></header>
@@ -153,7 +158,7 @@ Find a time that works for both of us, avoiding lunch, and add a short agenda: 1
   <h3 class="bp-h">Fabrikam Components makes safety parts for car makers</h3>
   <div class="bp-flow">
    <div class="bp-node"><div class="bp-ico">🏭</div><b>Fabrikam Components</b><small>Line 3 · seat-rail brackets</small></div>
-   <div class="bp-road"><div class="bp-truck">🚚<span>Lot L3-1113 · 2,400 units</span></div></div>
+   <div class="bp-road"><div class="bp-truck"><i class="bp-tk">🚚</i><span>Lot L3-1113 · 2,400 units</span></div></div>
    <div class="bp-node"><div class="bp-ico">🚗</div><b>Contoso Motors</b><small>Your biggest customer</small></div>
   </div>
   <div class="bp-mail"><div class="bp-mailh">📧 Monday 08:12 · <b>URGENT</b> from Contoso Motors</div>
@@ -191,15 +196,18 @@ Find a time that works for both of us, avoiding lunch, and add a short agenda: 1
 <p class="bp-note">All companies, people and figures are fictional.</p>
 </section>
 <section id="roleplay"><h2>Role play: pick your character</h2><p>Same crisis, six roles. Pick a character, work through the exercises from that point of view, and share what Copilot did for you.</p><figure class="fig"><img src="images/roleplay-mei-lins-monday-comic.png" alt="Mei Lin&#x27;s Monday: a Copilot story" loading="lazy"><figcaption>Mei Lin&#x27;s Monday: a Copilot story</figcaption></figure><figure class="fig"><img src="images/roleplay-pick-your-character.png" alt="Role play: pick your character" loading="lazy"><figcaption>Role play: pick your character</figcaption></figure><div class="howto"><h3>🎭 How to play</h3>
-<ol class="steps"><li><b>Pick one character</b> from the cards below, or take the one your trainer gives you. In a team, everyone takes a different role.</li><li><b>Do every exercise in order</b> (Scenes 1–6), but play it as your character: paste your <b>role line</b> from the table under each case prompt before you send it.</li><li><b>Spend extra time on your focus scenes.</b> They're where your character's mission lives.</li><li><b>Share back.</b> At each debrief, post one line in the class chat: <i>“As the [role], Copilot helped me … in [x] minutes. Next time I'll …”</i></li></ol>
-<table><tr><th>Character</th><th>Mission</th><th>Focus scenes</th><th>Your role line (add it to each prompt)</th></tr>
+<ol class="steps"><li><b>Pick your character below.</b> The guide remembers your choice, and the menu bar shows who you are.</li><li><b>Do every case exercise in order</b> (Scenes 1–6). Under each case prompt you'll now see a green <b>🎭 Copy as [your role]</b> button. Use it instead of the normal Copy button: it copies the prompt <i>with your role line already added</i>. That's the only change.</li><li><b>Look for the ⭐ badge.</b> Each scene tells you whose focus scene it is. If it's yours, spend extra time there and be ready to share in the debrief.</li><li><b>Share back.</b> At each debrief, post one line in the class chat: <i>“As the [role], Copilot helped me … in [x] minutes. Next time I'll …”</i></li></ol>
+<p class="rp-note"><b>When not to use your role:</b> the Warm-up and the “🔁 Now try it on your own work” prompts are about <i>you</i>, so use the normal Copy button there.</p>
+<div class="rp-pick" id="rpPick"><b>I am playing:</b> <button type="button" data-r="">No role (just follow Mei Lin)</button><button type="button" data-r="pm">Plant manager</button><button type="button" data-r="qe">Quality engineer</button><button type="button" data-r="ll">Line leader</button><button type="button" data-r="mt">Maintenance tech</button><button type="button" data-r="sp">Supply planner</button><button type="button" data-r="cs">Customer service</button></div>
+<p class="rp-status" id="rpStatus"></p>
+<details class="own"><summary>See all role lines and focus scenes</summary><table><tr><th>Character</th><th>Mission</th><th>Focus scenes</th><th>Your role line (add it to each prompt)</th></tr>
 <tr><td><b>Plant manager</b></td><td>Brief leadership</td><td>1, 5 (Ex 1–4, 17–19)</td><td><div class="pw"><button class="cp" type="button">Copy</button><pre class="prompt sm">I am the plant manager. Focus on business impact, cost and the decisions I need to make.</pre></div></td></tr>
 <tr><td><b>Quality engineer</b></td><td>Find the root cause</td><td>1, 2 (Ex 1–8)</td><td><div class="pw"><button class="cp" type="button">Copy</button><pre class="prompt sm">I am the quality engineer. Focus on root cause, evidence and getting the 8D right.</pre></div></td></tr>
 <tr><td><b>Line leader</b></td><td>Run a safe night shift</td><td>1, 6 (Ex 1–4, 20–21)</td><td><div class="pw"><button class="cp" type="button">Copy</button><pre class="prompt sm">I am the night-shift line leader. Focus on what my team must do differently on the next shift.</pre></div></td></tr>
 <tr><td><b>Maintenance tech</b></td><td>Stop tool failures</td><td>3, 6 (Ex 9–12, 20–21)</td><td><div class="pw"><button class="cp" type="button">Copy</button><pre class="prompt sm">I am the maintenance technician. Focus on equipment, calibration and downtime.</pre></div></td></tr>
 <tr><td><b>Supply planner</b></td><td>Ship 1,800 parts by Wednesday</td><td>3, 4 (Ex 9–16)</td><td><div class="pw"><button class="cp" type="button">Copy</button><pre class="prompt sm">I am the supply planner. Focus on stock, output and whether we can ship 1,800 good parts by Wednesday.</pre></div></td></tr>
-<tr><td><b>Customer service</b></td><td>Calm the customer</td><td>4 (Ex 13–16)</td><td><div class="pw"><button class="cp" type="button">Copy</button><pre class="prompt sm">I am the customer service lead. Focus on what we can safely promise the customer, and keep the tone calm and factual.</pre></div></td></tr></table>
-<p class="tip"><b>Example:</b> in Exercise 1, the quality engineer sends the shift-notes prompt plus <i>“I am the quality engineer. Focus on root cause, evidence and getting the 8D right.”</i> The supply planner sends the same prompt with their own line. Compare the two answers in the debrief: same data, a different view for each role.</p></div>
+<tr><td><b>Customer service</b></td><td>Calm the customer</td><td>4 (Ex 13–16)</td><td><div class="pw"><button class="cp" type="button">Copy</button><pre class="prompt sm">I am the customer service lead. Focus on what we can safely promise the customer, and keep the tone calm and factual.</pre></div></td></tr></table></details>
+<p class="tip"><b>Example:</b> in Exercise 1, the quality engineer selects 🎭 Copy as Quality engineer, so the shift-notes prompt is sent with <i>“I am the quality engineer. Focus on root cause, evidence and getting the 8D right.”</i> The supply planner does the same and gets their own line. Compare the two answers in the debrief: same data, a different view for each role.</p></div>
 </section><section id="story"><h2>The story</h2>
 <p><b>Monday morning, 08:12.</b> Contoso Motors, your biggest automotive customer, emails: their assembly line found <b>14 seat-rail brackets with loose bolts</b> from your latest shipment (lot L3-1113, 2,400 units). It is a safety-related part. They want containment confirmed today, an 8D report within days — and they need 1,800 good parts by Wednesday.</p>
 <p>You are <b>Mei Lin Tan, Plant Quality &amp; Operations Manager</b> at Fabrikam Components. Your job today: find out what happened on Line 3, prove it with data, write the report, reply to the customer, brief leadership — and make sure it never happens again. Let’s go.</p>
@@ -357,4 +365,31 @@ pb.addEventListener('click',function(){if(!playing&&act===3&&el>=DUR[3]){show(1)
 function start(){if(started)return;started=true;show(1);t0=performance.now();timer=requestAnimationFrame(tick);}
 if('IntersectionObserver' in window){new IntersectionObserver(function(e,o){if(e[0].isIntersecting){start();o.disconnect();}},{threshold:.35}).observe(st);}else{start();}
 })();
-</script></body></html>
+</script><script>(function(){
+var R={pm:['Plant manager','I am the plant manager. Focus on business impact, cost and the decisions I need to make.'],
+qe:['Quality engineer','I am the quality engineer. Focus on root cause, evidence and getting the 8D right.'],
+ll:['Line leader','I am the night-shift line leader. Focus on what my team must do differently on the next shift.'],
+mt:['Maintenance tech','I am the maintenance technician. Focus on equipment, calibration and downtime.'],
+sp:['Supply planner','I am the supply planner. Focus on stock, output and whether we can ship 1,800 good parts by Wednesday.'],
+cs:['Customer service','I am the customer service lead. Focus on what we can safely promise the customer, and keep the tone calm and factual.']};
+var F={chat:['pm','qe','ll'],word:['qe'],excel:['mt','sp'],outlook:['sp','cs'],ppt:['pm'],agent:['ll','mt']};
+var role='';try{role=localStorage.getItem('rpRole')||'';}catch(e){}
+var nav=document.querySelector('nav'),badge=document.createElement('a');badge.className='rpbadge';badge.href='#roleplay';nav.appendChild(badge);
+Object.keys(F).forEach(function(id){var sec=document.getElementById(id);if(!sec)return;
+ var bar=document.createElement('p');bar.className='rpbar';bar.setAttribute('data-sec',id);
+ var anchor=sec.querySelector('figure.scene')||sec.querySelector('.intro');anchor.parentNode.insertBefore(bar,anchor.nextSibling);
+ sec.querySelectorAll('.pw').forEach(function(pw){if(pw.closest('details.own'))return;
+  var b=document.createElement('button');b.type='button';b.className='cpr';pw.appendChild(b);
+  b.addEventListener('click',function(){if(!role)return;var t=pw.querySelector('pre').innerText.replace(/\s+$/,'')+'\n\n'+R[role][1];
+   navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent='Copied with your role line ✓';setTimeout(function(){b.textContent=o;},1600);});});});});
+function render(){document.body.classList.toggle('has-role',!!role);
+ document.querySelectorAll('#rpPick button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-r')===role);});
+ var nm=role?R[role][0]:'';
+ document.getElementById('rpStatus').textContent=role?('✅ You are playing the '+nm+'. Look for the green 🎭 Copy as '+nm+' buttons in Scenes 1–6.'):'No role selected: use the normal Copy buttons and follow Mei Lin.';
+ badge.textContent=role?('🎭 '+nm):'🎭 Pick a role';
+ document.querySelectorAll('.cpr').forEach(function(b){b.textContent='🎭 Copy as '+nm;});
+ document.querySelectorAll('.rpbar').forEach(function(bar){var f=F[bar.getAttribute('data-sec')],names=f.map(function(k){return R[k][0];}).join(', '),mine=role&&f.indexOf(role)>-1;
+  bar.classList.toggle('mine',!!mine);
+  bar.textContent=mine?('⭐ This is one of your focus scenes, '+nm+'. Spend extra time here and be ready to share.'):('🎭 Focus scene for: '+names+'.'+(role?' Still do the exercises with your 🎭 Copy as '+nm+' button.':''));});}
+document.querySelectorAll('#rpPick button').forEach(function(b){b.addEventListener('click',function(){role=b.getAttribute('data-r');try{localStorage.setItem('rpRole',role);}catch(e){}render();});});
+render();})();</script></body></html>
