@@ -33,11 +33,60 @@ ul.chk{list-style:none;padding-inline-start:0}ul.chk li{margin-block:6px}
 footer{max-width:1000px;margin-inline:auto;padding:10px 28px 40px;font-size:12.5px;color:var(--muted)}
 code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:12.5px}
 @media print{nav,.cp{display:none}body{background:#fff;color:#000}section{box-shadow:none;border:1px solid #ccc}details.own{display:block}.prompt{background:#f3f3f3;color:#000;border:1px solid #ccc}}
-.fig{margin:16px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}.fig.small img{max-width:560px}.fig figcaption{font-size:13px;color:var(--muted)}</style></head><body>
+.fig{margin:16px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}.fig.small img{max-width:560px}.fig figcaption{font-size:13px;color:var(--muted)}.bp-stage{position:relative;background:linear-gradient(160deg,#0b2740,#0b3d61 55%,#0f5d80);color:#fff;border-radius:14px;padding:16px 18px 14px;min-height:560px;overflow:hidden}
+.bp-tabs{display:flex;gap:6px;flex-wrap:wrap}.bp-tab{flex:1 1 150px;background:rgba(255,255,255,.08);color:#cfe3f5;border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:7px 10px;font-weight:600;cursor:pointer;font-size:13.5px}
+.bp-stage[data-act="1"] .bp-tab[data-go="1"],.bp-stage[data-act="2"] .bp-tab[data-go="2"],.bp-stage[data-act="3"] .bp-tab[data-go="3"]{background:#2aa0a4;color:#fff;border-color:#2aa0a4}
+.bp-stage[data-act="2"] .bp-tab[data-go="2"]{background:#c8423b;border-color:#c8423b}
+.bp-bar{height:4px;background:rgba(255,255,255,.15);border-radius:2px;margin-block:10px 6px;overflow:hidden}.bp-bar span{display:block;height:100%;width:0;background:#7fe3e6}
+.bp-act{display:none}.bp-stage[data-act="1"] .bp-a1{display:block}.bp-stage[data-act="2"] .bp-a23,.bp-stage[data-act="3"] .bp-a23{display:block}
+.bp-h{margin:6px 0 12px;font-size:20px;color:#fff;text-align:center;animation:bpUp .6s both}
+.bp-h3{display:none}.bp-stage[data-act="3"] .bp-h2{display:none}.bp-stage[data-act="3"] .bp-h3{display:block}
+.bp-flow{display:flex;align-items:center;gap:8px;margin-block:8px 14px}
+.bp-node{flex:0 0 170px;background:rgba(255,255,255,.1);border-radius:12px;padding:12px;text-align:center;animation:bpPop .6s both}.bp-node:last-child{animation-delay:.3s}
+.bp-node b{display:block}.bp-node small{color:#b8d4ea}.bp-ico{font-size:42px}
+.bp-road{position:relative;flex:1;height:60px;border-block-end:4px dashed rgba(255,255,255,.35)}
+.bp-truck{position:absolute;bottom:2px;font-size:38px;white-space:nowrap;animation:bpDrive 3s .5s ease-in-out both}.bp-truck span{font-size:12px;background:#f2b600;color:#222;border-radius:6px;padding:2px 6px;margin-inline-start:4px;vertical-align:middle}
+.bp-mail{max-width:620px;margin-inline:auto;background:#fff;color:#1b1b1b;border-radius:10px;border-inline-start:6px solid #d13438;padding:10px 16px;box-shadow:0 8px 24px rgba(0,0,0,.35);animation:bpDrop .7s 3.6s both}
+.bp-mail p{margin:6px 0}.bp-mail ul{margin:4px 0;padding-inline-start:20px}.bp-mailh{font-size:13.5px;color:#d13438}
+.bp-you{text-align:center;font-size:16px;margin-block:14px 4px;animation:bpUp .6s 5.4s both}
+.bp-mid{display:flex;align-items:center;justify-content:center;gap:22px;margin-block-end:10px}
+.bp-me{position:relative;font-size:56px;width:84px;height:84px;display:grid;place-items:center;background:rgba(255,255,255,.12);border-radius:50%}
+.bp-sweat{position:absolute;top:-4px;inset-inline-end:-6px;font-size:22px;animation:bpBob 1s infinite}
+.bp-cop{display:none;width:84px;height:84px;border-radius:50%;place-items:center;font-size:44px;background:radial-gradient(circle,#7fe3e6,#2aa0a4 60%,#0f6cbd);box-shadow:0 0 0 0 rgba(127,227,230,.7);animation:bpPulse 1.8s infinite,bpPop .6s both}
+.bp-clock{background:rgba(209,52,56,.18);border:1px solid #d13438;border-radius:10px;padding:8px 12px;min-width:220px;animation:bpShake .5s 1.2s 3}
+.bp-meter{height:8px;background:rgba(255,255,255,.2);border-radius:4px;margin-block-start:6px;overflow:hidden}.bp-meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#f2b600,#d13438);animation:bpFill 5s .3s forwards}
+.bp-mlabel{color:#f5b5b5}
+.bp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;perspective:900px}
+.bp-card{height:118px;animation:bpPop .5s calc(var(--d)*.7s + .5s) both}
+.bp-in{position:relative;width:100%;height:100%;transition:transform .8s;transform-style:preserve-3d;transition-delay:calc(var(--d)*.45s + .6s)}
+.bp-f,.bp-b{position:absolute;inset:0;border-radius:10px;padding:10px 12px;backface-visibility:hidden;display:flex;flex-direction:column;gap:4px}
+.bp-f{background:#fff3f2;color:#3b1513;border:2px solid #d13438}.bp-f span{font-size:13px;color:#7a2b28}
+.bp-b{background:#e9fbfb;color:#0b3d61;border:2px solid #2aa0a4;transform:rotateY(180deg)}.bp-b span{font-size:13px}.bp-b a{margin-block-start:auto;font-size:12.5px;font-weight:700;color:#0f6cbd}
+.bp-b b::before{content:"✨ "}
+.bp-end{display:none;text-align:center;font-size:17px;margin-block:14px 0}.bp-end a{color:#7fe3e6;font-weight:700}
+.bp-stage[data-act="3"] .bp-in{transform:rotateY(180deg)}
+.bp-stage[data-act="3"] .bp-card{animation:none}
+.bp-stage[data-act="3"] .bp-cop{display:grid}.bp-stage[data-act="3"] .bp-sweat,.bp-stage[data-act="3"] .bp-clock{display:none}
+.bp-stage[data-act="3"] .bp-end{display:block;animation:bpUp .6s 3.6s both}
+.bp-stage[data-act="2"] .bp-card .bp-f{animation:bpShake .4s calc(var(--d)*.7s + 1s) 2}
+.bp-ctrl{display:flex;justify-content:center;gap:8px;margin-block-start:14px}.bp-ctrl button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:6px 14px;cursor:pointer;font-size:14px}.bp-ctrl button:hover{background:rgba(255,255,255,.22)}
+.bp-note{font-size:12.5px;color:var(--muted);margin-block:8px 0}
+@keyframes bpUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes bpPop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+@keyframes bpDrive{from{inset-inline-start:0;opacity:0}10%{opacity:1}to{inset-inline-start:calc(100% - 230px);opacity:1}}
+@keyframes bpDrop{from{opacity:0;transform:translateY(-40px) scale(.9)}70%{transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes bpShake{0%,100%{transform:none}25%{transform:translateX(-4px) rotate(-1deg)}75%{transform:translateX(4px) rotate(1deg)}}
+@keyframes bpFill{to{width:95%}}
+@keyframes bpBob{50%{transform:translateY(5px)}}
+@keyframes bpPulse{0%{box-shadow:0 0 0 0 rgba(127,227,230,.7)}70%{box-shadow:0 0 0 22px rgba(127,227,230,0)}100%{box-shadow:0 0 0 0 rgba(127,227,230,0)}}
+@media (max-width:700px){.bp-grid{grid-template-columns:1fr 1fr}.bp-flow{flex-direction:column}.bp-road{width:100%;flex:0 0 60px}.bp-node{flex:none;width:100%}.bp-stage{min-height:0}}
+@media (prefers-reduced-motion:reduce){.bp-stage *{animation:none!important;transition:none!important}.bp-truck{inset-inline-start:auto;inset-inline-end:0}.bp-meter i{width:95%}}
+@media print{.bp-ctrl,.bp-bar{display:none}.bp-stage{background:#0b3d61}}
+</style></head><body>
 <header><h1>Microsoft 365 Copilot — Hands-on Learner Guide</h1>
 <p><b>Your day as a plant manager, with Copilot.</b> 21 short exercises across Copilot Chat, Word, Excel, Outlook, PowerPoint and Agent Builder.</p>
 <p>Tick each exercise as you go. Every exercise ends with a “try it on your own work” prompt — that’s where the real value is.</p></header>
-<nav><a href="#start">Start here</a><a href="#roleplay">Role play</a><a href="#story">The story</a><a href="#chat">Copilot Chat</a><a href="#word">Word</a><a href="#excel">Excel</a><a href="#outlook">Outlook</a><a href="#ppt">PowerPoint</a><a href="#agent">Agent Builder</a><a href="#roles">Prompts for your role</a><a href="#challenge">10-day challenge</a><a href="#survey">Feedback</a></nav>
+<nav><a href="#start">Start here</a><a href="#bigpicture">Big picture</a><a href="#roleplay">Role play</a><a href="#story">The story</a><a href="#chat">Copilot Chat</a><a href="#word">Word</a><a href="#excel">Excel</a><a href="#outlook">Outlook</a><a href="#ppt">PowerPoint</a><a href="#agent">Agent Builder</a><a href="#roles">Prompts for your role</a><a href="#challenge">10-day challenge</a><a href="#survey">Feedback</a></nav>
 <main>
 <section id="start"><h2>Start here</h2>
 <h3>✅ Before you begin</h3><ul class="chk">
@@ -56,6 +105,58 @@ code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:12.5px}
 <tr><td><a href="practice-files/Customer_Escalation_Email_Thread.txt" download>⬇ Customer_Escalation_Email_Thread.txt</a></td><td>The customer complaint email thread</td></tr>
 <tr><td><a href="practice-files/Torque_Check_SOP_Line3.docx" download>⬇ Torque_Check_SOP_Line3.docx</a></td><td>The torque verification SOP (standard operating procedure)</td></tr></table>
 <p class="intro">All companies, people, part numbers and figures in the practice files are fictional.</p></section>
+<section id="bigpicture" class="bp">
+<h2>The big picture <span class="sub">— watch this before you start</span></h2>
+<p class="intro">A 30-second story in three acts: the business, the pain, and how Copilot helps. Use the buttons to pause or replay.</p>
+<div class="bp-stage" id="bpStage" data-act="1" aria-live="polite">
+ <div class="bp-tabs" role="tablist">
+  <button type="button" class="bp-tab" data-go="1">1 · The big picture</button>
+  <button type="button" class="bp-tab" data-go="2">2 · The pain point</button>
+  <button type="button" class="bp-tab" data-go="3">3 · Copilot helps</button>
+ </div>
+ <div class="bp-bar"><span id="bpProg"></span></div>
+
+ <div class="bp-act bp-a1">
+  <h3 class="bp-h">Fabrikam Components makes safety parts for car makers</h3>
+  <div class="bp-flow">
+   <div class="bp-node"><div class="bp-ico">🏭</div><b>Fabrikam Components</b><small>Line 3 · seat-rail brackets</small></div>
+   <div class="bp-road"><div class="bp-truck">🚚<span>Lot L3-1113 · 2,400 units</span></div></div>
+   <div class="bp-node"><div class="bp-ico">🚗</div><b>Contoso Motors</b><small>Your biggest customer</small></div>
+  </div>
+  <div class="bp-mail"><div class="bp-mailh">📧 Monday 08:12 · <b>URGENT</b> from Contoso Motors</div>
+   <p>We found <b>14 seat-rail brackets with loose bolts</b> on our assembly line. This is a <b>safety-related part</b>.</p>
+   <ul><li>Confirm containment <b>today</b></li><li>Send the <b>8D report</b> within days</li><li>Ship <b>1,800 good parts by Wednesday</b></li></ul></div>
+  <p class="bp-you">👩‍🔧 You are <b>Mei Lin Tan</b>, Plant Quality &amp; Operations Manager. The clock has started.</p>
+ </div>
+
+ <div class="bp-act bp-a23">
+  <h3 class="bp-h bp-h2">Everything Mei Lin needs is scattered — and everyone needs it now</h3>
+  <h3 class="bp-h bp-h3">Same Monday, same files — with Copilot as her assistant</h3>
+  <div class="bp-mid">
+   <div class="bp-me">👩‍🔧<span class="bp-sweat">💦</span></div>
+   <div class="bp-cop" aria-hidden="true"><span>💬</span></div>
+   <div class="bp-clock">⏰ <b>1,800 parts by Wednesday</b><div class="bp-meter"><i></i></div><small class="bp-mlabel">Pressure</small></div>
+  </div>
+  <div class="bp-grid">
+   <div class="bp-card" style="--d:0"><div class="bp-in"><div class="bp-f"><b>📝 A week of shift notes</b><span>The clues are spread across 15 handovers</span></div><div class="bp-b"><b>Copilot Chat</b><span>Finds the link: overdue calibration + skipped checks</span><a href="#chat">Scene 1 →</a></div></div></div>
+   <div class="bp-card" style="--d:1"><div class="bp-in"><div class="bp-f"><b>📄 Half-written 8D report</b><span>D5 and D7 are still blank</span></div><div class="bp-b"><b>Word</b><span>Drafts the missing sections from her files</span><a href="#word">Scene 2 →</a></div></div></div>
+   <div class="bp-card" style="--d:2"><div class="bp-in"><div class="bp-f"><b>📊 Three weeks of line data</b><span>Nobody has time to analyse it</span></div><div class="bp-b"><b>Excel</b><span>Adds OEE and spots the night-shift defect spike</span><a href="#excel">Scene 3 →</a></div></div></div>
+   <div class="bp-card" style="--d:3"><div class="bp-in"><div class="bp-f"><b>📧 6 emails · 4 people</b><span>A 24-hour deadline, and no over-promising</span></div><div class="bp-b"><b>Outlook</b><span>Summarises the thread and drafts a calm reply</span><a href="#outlook">Scene 4 →</a></div></div></div>
+   <div class="bp-card" style="--d:4"><div class="bp-in"><div class="bp-f"><b>📅 Monthly Operations Review</b><span>Leadership wants a briefing</span></div><div class="bp-b"><b>PowerPoint</b><span>Turns the 8D report into a deck</span><a href="#ppt">Scene 5 →</a></div></div></div>
+   <div class="bp-card" style="--d:5"><div class="bp-in"><div class="bp-f"><b>📘 The SOP nobody reads</b><span>Not at 2 a.m. on night shift</span></div><div class="bp-b"><b>Agent</b><span>Answers SOP questions for every shift</span><a href="#agent">Scene 6 →</a></div></div></div>
+  </div>
+  <p class="bp-end">Copilot drafts. <b>Mei Lin decides.</b> Now it’s your turn — <a href="#chat">start Scene 1 →</a></p>
+ </div>
+
+ <div class="bp-ctrl">
+  <button type="button" id="bpPrev" aria-label="Previous act">◀</button>
+  <button type="button" id="bpPlay" aria-label="Pause">⏸ Pause</button>
+  <button type="button" id="bpNext" aria-label="Next act">▶</button>
+  <button type="button" id="bpReplay">↺ Replay</button>
+ </div>
+</div>
+<p class="bp-note">All companies, people and figures are fictional.</p>
+</section>
 <section id="roleplay"><h2>Role play: pick your character</h2><p>Same crisis, six roles. Pick a character, work through the exercises from that point of view, and share what Copilot did for you.</p><figure class="fig"><img src="images/roleplay-mei-lins-monday-comic.png" alt="Mei Lin&#x27;s Monday: a Copilot story" loading="lazy"><figcaption>Mei Lin&#x27;s Monday: a Copilot story</figcaption></figure><figure class="fig"><img src="images/roleplay-pick-your-character.png" alt="Role play: pick your character" loading="lazy"><figcaption>Role play: pick your character</figcaption></figure></section><section id="story"><h2>The story</h2>
 <p><b>Monday morning, 08:12.</b> Contoso Motors, your biggest automotive customer, emails: their assembly line found <b>14 seat-rail brackets with loose bolts</b> from your latest shipment (lot L3-1113, 2,400 units). It is a safety-related part. They want containment confirmed today, an 8D report within days — and they need 1,800 good parts by Wednesday.</p>
 <p>You are <b>Mei Lin Tan, Plant Quality &amp; Operations Manager</b> at Fabrikam Components. Your job today: find out what happened on Line 3, prove it with data, write the report, reply to the customer, brief leadership — and make sure it never happens again. Let’s go.</p>
@@ -195,4 +296,22 @@ Answer only from the attached [SOP / policy / manual]. Always cite the section. 
 </main>
 <footer><p>Practice scenario, people, companies and data are fictional and created for training. Copilot features and button names can vary by licence, app version and organisation settings.</p>
 <p>AI-generated content may be inaccurate. Check for accuracy.</p></footer>
-<script>document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.querySelector('pre').innerText;navigator.clipboard.writeText(t).then(function(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)})})});</script></body></html>
+<script>document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.querySelector('pre').innerText;navigator.clipboard.writeText(t).then(function(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy'},1500)})})});</script><script>(function(){var st=document.getElementById('bpStage');if(!st)return;
+var DUR={1:9000,2:9000,3:11000},act=1,playing=true,t0=0,el=0,timer=null,started=false,prog=document.getElementById('bpProg'),pb=document.getElementById('bpPlay');
+function show(n){act=n;
+ st.querySelectorAll('.bp-act').forEach(function(x){x.style.display='none';});void st.offsetWidth;
+ st.querySelectorAll('.bp-act').forEach(function(x){x.style.display='';});void st.offsetWidth;
+ st.setAttribute('data-act',String(n));el=0;t0=performance.now();}
+function tick(now){if(playing){el+=now-t0;}t0=now;var p=Math.min(el/DUR[act],1);prog.style.width=(p*100)+'%';
+ if(playing&&p>=1){if(act<3){show(act+1);}else{playing=false;pb.textContent='▶ Play';}}
+ timer=requestAnimationFrame(tick);}
+function setPlay(v){playing=v;pb.textContent=v?'⏸ Pause':'▶ Play';st.querySelectorAll('.bp-act *').forEach(function(x){x.style.animationPlayState=v?'running':'paused';});}
+st.querySelectorAll('.bp-tab').forEach(function(b){b.addEventListener('click',function(){show(+b.getAttribute('data-go'));setPlay(true);});});
+document.getElementById('bpPrev').addEventListener('click',function(){show(Math.max(1,act-1));setPlay(true);});
+document.getElementById('bpNext').addEventListener('click',function(){show(Math.min(3,act+1));setPlay(true);});
+document.getElementById('bpReplay').addEventListener('click',function(){show(1);setPlay(true);});
+pb.addEventListener('click',function(){if(!playing&&act===3&&el>=DUR[3]){show(1);}setPlay(!playing);});
+function start(){if(started)return;started=true;show(1);t0=performance.now();timer=requestAnimationFrame(tick);}
+if('IntersectionObserver' in window){new IntersectionObserver(function(e,o){if(e[0].isIntersecting){start();o.disconnect();}},{threshold:.35}).observe(st);}else{start();}
+})();
+</script></body></html>
